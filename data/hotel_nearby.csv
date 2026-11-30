@@ -1,24 +1,4 @@
 query,nights,adults,day,hotel,price,fetched
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Alex Maastricht,93,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Amrâth Grand Hotel de l'Empereur,75,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Amrâth Hotel Bigarré,68,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Amrâth Hotel DuCasque,111,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,"Crowne Plaza Maastricht, an IHG Hotel",86,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Garner Hotel Maastricht by IHG,75,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Hotel NH Maastricht,64,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Hotel Sansa,74,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Kaboom Hotel,63,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Kruisherenhotel Maastricht,236,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Leonardo Boutique Hotel Maastricht City Center,97,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Maison Haas Hustinx & Sanctum Spa,167,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Novotel Maastricht,74,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,The Green Elephant Hostel & Spa,29,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Van der Valk Hotel Maastricht,127,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,Van der Valk Hotel Maastricht-Maas,148,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,W Y C K - E N D boutique hotel - Three-Bedroom Apartment,94,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,WYCK-END boutique hotel,101,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,accademia00 - Quadruple Room with Private External Bathroom,126,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-11-30,easyHotel Maastricht City Centre,63,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-01,Alex Maastricht,110,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-01,Amrâth Grand Hotel de l'Empereur,78,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-01,Amrâth Hotel Bigarré,73,2026-11-15T16:18:09
@@ -451,26 +431,6 @@ Amrâth Grand Hotel De L'Empereur,3,2,2026-12-20,Van der Valk Hotel Maastricht,1
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-20,Van der Valk Hotel Maastricht-Maas,201,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-20,W Y C K - E N D boutique hotel - Deluxe Double Room,175,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-20,WYCK-END boutique hotel,175,2026-11-15T16:18:09
-Hotel Krallerhof,1,2,2026-11-30,Apart Herzog - Design Apartments Leogang,175,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Birnhornblick,228,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Birnhornblick - Superior Two-Bedroom Apartment,222,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Chalet Leogang - Eder,175,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Good Life Resort Riederalm,175,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Haus Weitblick,175,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Holzhotel Forsthofalm,274,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Hotel Der Löwe,271,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Hotel Gasthof Brentwirt,175,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Hotel Krallerhof,566,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Hotel Leonhard in Leogang,175,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Hotel Rupertus,497,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Hotel Salzburger Hof Leogang,325,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Naturhotel Forsthofgut,175,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,PRIESTEREGG Premium ECO Resort,175,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,PURADIES Naturresort,175,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,SENHOOG Luxus Wellness Chalet,175,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Stockinggut by AvenidA,175,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,Stockis Mountain Destillerie & Living,175,2026-11-03T08:39:14
-Hotel Krallerhof,1,2,2026-11-30,mama thresl,269,2026-11-03T08:39:14
 Hotel Krallerhof,1,2,2026-12-01,Apart Herzog - Design Apartments Leogang,175,2026-11-03T08:39:14
 Hotel Krallerhof,1,2,2026-12-01,Birnhornblick,279,2026-11-03T08:39:14
 Hotel Krallerhof,1,2,2026-12-01,Chalet Leogang - Eder,175,2026-11-03T08:39:14
@@ -4788,25 +4748,6 @@ Hotel Krallerhof,1,2,2027-07-31,SENHOOG Luxus Wellness Chalet,175,2026-11-03T08:
 Hotel Krallerhof,1,2,2027-07-31,Stockinggut by AvenidA,229,2026-11-03T08:37:02
 Hotel Krallerhof,1,2,2027-07-31,Stockis Mountain Destillerie & Living,175,2026-11-03T08:37:02
 Hotel Krallerhof,1,2,2027-07-31,mama thresl,175,2026-11-03T08:37:02
-Kempinski Palace Engelberg,1,2,2026-11-30,'DAHElM',304,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,7BR Luxury Chalet near Interlaken • AC • 18 guests by SwissDreamLiving,1234,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,ALPENGARTEN EIGENTHAL - Private Wellness Retreat,485,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,Alpine feeling & lakeside,105,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,Chalet 87- Mountain Chalet with spectacular Views,467,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,Chalet ALPEN LOTUS,530,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,Cosy Chalet 87 in Engelberg with spectacular mountain and lake Views - Three-Bedroom Chalet,528,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,"Eigerblick in Grindelwald: Apartment with mountain views, a garden, and a ski lift just 10 minutes away",188,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,Holiday apartment Rigi Kaltbad for 1 - 5 persons with 2 bedrooms - Holiday apartment,375,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,Insane Villa in the nature,612,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,Kempinski Palace Engelberg,618,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,Luna o Mountainview o Pizzaoven,343,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,Lupshalte,197,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,"Realp-Andermatt 3,5 locali giardino privato In mezzo la natura, spettacolare per appassionati montanbike, pesca ecc In inverno fai sci di fondo dal giardino e con il treno davanti a casa si raggiunge in 5min il comprensorio scistico di Andermatt",291,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,"Rigi Paradise in Vitznau, Lake access, Ferry Terminal, Rigibahn, Restaurants all 2 minutes walking distance",404,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,The Base Andermatt,374,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,Titlis Resort - Studio,435,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,presence: grosszüges Loft_ bis 6 Pers_zentral,336,2026-11-02T17:21:06
-Kempinski Palace Engelberg,1,2,2026-11-30,”Heimet” im Berner Oberland,295,2026-11-02T17:21:06
 Kempinski Palace Engelberg,1,2,2026-12-08,Kempinski Palace Engelberg,633,2026-11-02T16:48:59
 Kempinski Palace Engelberg,1,2,2026-12-09,Kempinski Palace Engelberg,636,2026-11-02T16:48:59
 Kempinski Palace Engelberg,1,2,2026-12-10,Kempinski Palace Engelberg,610,2026-11-02T16:48:59
@@ -4891,41 +4832,6 @@ Kempinski Palace Engelberg,1,2,2026-12-21,Panorama Lakeside Retreat Seelisberg,2
 Kempinski Palace Engelberg,1,2,2026-12-21,Serviced Apartments – Kirchbühl@home,345,2026-11-02T16:48:59
 Kempinski Palace Engelberg,1,2,2026-12-21,Serviced Apartments – Kirchbühl@home - Studio (502),404,2026-11-02T16:48:59
 Kempinski Palace Engelberg,1,2,2026-12-21,Wohnung mit Herz,232,2026-11-02T16:48:59
-Steigenberger Frankfurt,1,2,2026-11-30,Adina Apartment Hotel Frankfurt Neue Oper,129,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Bed and Pool - One-Bedroom Apartment,151,2026-11-02T16:48:59
-Steigenberger Frankfurt,1,2,2026-11-30,Boutique Kaiser - Hotel Apartments - Family Studio,232,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Cult Hotel Frankfurt City,38,2026-11-02T16:48:59
-Steigenberger Frankfurt,1,2,2026-11-30,Frankfurt Marriott Hotel,157,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Grandhotel Hessischer Hof,152,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Hilton Frankfurt City Centre,167,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Hotel Liebig,154,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Hotel Motel One Frankfurt-Römer,99,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Hotel NH Collection Frankfurt Spin Tower,133,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Hotel Schopenhauer Hof,116,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2026-11-30,Hotel Villa Orange,123,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-11-30,Hotel nhow Frankfurt,142,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,JW Marriott Hotel Frankfurt,357,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Kimpton Main Frankfurt by IHG,225,2026-11-10T12:40:10
-Steigenberger Frankfurt,1,2,2026-11-30,"LUME Boutique Hotel, Autograph Collection",201,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,LUXUS 5 Zi-Wohnung + Balkon in TOP-Lage FFM+KLIMA - Three-Bedroom Apartment,668,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Le Méridien Frankfurt,163,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2026-11-30,Lindenberg,175,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-11-30,Main Plaza | Suite Tower,105,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,"Numa Frankfurt Bloc - Medium Room, Stairs Access Only",112,2026-11-10T12:40:10
-Steigenberger Frankfurt,1,2,2026-11-30,Premier Inn Frankfurt Westend Hotel,50,2026-11-02T16:48:59
-Steigenberger Frankfurt,1,2,2026-11-30,Residence Inn Frankfurt City Center,149,2026-11-02T16:48:59
-Steigenberger Frankfurt,1,2,2026-11-30,"Roomers Frankfurt Central, Autograph Collection",180,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Ruby Louise Hotel Frankfurt by IHG,127,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,SAKS Urban Design Hotel Frankfurt,118,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Sofitel Frankfurt Opera,290,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Steigenberger Airport Hotel Frankfurt,89,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Steigenberger Frankfurter Hof,203,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,Steigenberger Hotel Bad Homburg,86,2026-11-02T16:48:59
-Steigenberger Frankfurt,1,2,2026-11-30,The Doorman Welle Frankfurt am Main - Studio,126,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2026-11-30,The Westin Grand Frankfurt,312,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-11-30,VILLA FLORENTINA,90,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-11-30,Wyndham Grand Frankfurt,128,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-11-30,smartments Frankfurt Airport,70,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-01,Adina Apartment Hotel Frankfurt Neue Oper,134,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-01,Boutique Kaiser - Hotel Apartments - Family Studio,232,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-01,"Capri by Fraser, Frankfurt - Deluxe Studio",182,2026-11-15T11:58:59
