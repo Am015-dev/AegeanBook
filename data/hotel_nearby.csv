@@ -1,25 +1,4 @@
 query,nights,adults,day,hotel,price,fetched
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Alex Maastricht,89,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Amrâth Grand Hotel de l'Empereur,67,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Amrâth Hotel Bigarré,62,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Amrâth Hotel DuCasque,97,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,"Crowne Plaza Maastricht, an IHG Hotel",91,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Derlon Hotel Maastricht,121,2026-11-15T14:11:01
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Garner Hotel Maastricht by IHG,82,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Hotel Beaumont,151,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Hotel NH Maastricht,81,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Hotel Sansa,66,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Kaboom Hotel,71,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Kruisherenhotel Maastricht,290,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Leonardo Boutique Hotel Maastricht City Center,88,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Maison Haas Hustinx & Sanctum Spa,178,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,The Dutch,85,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,The Green Elephant Hostel & Spa,31,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Urban Residences Maastricht - Penthouse,145,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Van der Valk Hotel Maastricht,126,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,Van der Valk Hotel Maastricht-Maas,139,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,W Y C K - E N D boutique hotel - Standard Room with King Bed,114,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-06,WYCK-END boutique hotel,101,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-07,Alex Maastricht,92,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-07,Amrâth Grand Hotel de l'Empereur,70,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-07,Amrâth Hotel Bigarré,71,2026-11-15T16:18:09
@@ -302,38 +281,6 @@ Amrâth Grand Hotel De L'Empereur,3,2,2026-12-20,Van der Valk Hotel Maastricht,1
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-20,Van der Valk Hotel Maastricht-Maas,201,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-20,W Y C K - E N D boutique hotel - Deluxe Double Room,175,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-20,WYCK-END boutique hotel,175,2026-11-15T16:18:09
-Steigenberger Frankfurt,1,2,2026-12-06,Adina Apartment Hotel Frankfurt Neue Oper,100,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Boutique Kaiser - Hotel Apartments - Deluxe Studio,118,2026-11-12T12:43:59
-Steigenberger Frankfurt,1,2,2026-12-06,Boutique Kaiser - Hotel Apartments - Family Studio,231,2026-11-08T11:28:26
-Steigenberger Frankfurt,1,2,2026-12-06,Boutique Kaiser - Hotel Apartments - Superior Studio,125,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-06,"Capri by Fraser, Frankfurt - Deluxe Studio",88,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Frankfurt Marriott Hotel,143,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Grandhotel Hessischer Hof,129,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Hilton Frankfurt City Centre,123,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Hotel Liebig,145,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Hotel Motel One Frankfurt-Römer,99,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Hotel NH Collection Frankfurt Spin Tower,99,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Hotel Villa Orange,94,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2026-12-06,Hotel nhow Frankfurt,105,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,IntercityHotel Frankfurt,43,2026-11-12T12:43:59
-Steigenberger Frankfurt,1,2,2026-12-06,JW Marriott Hotel Frankfurt,224,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Kimpton Main Frankfurt by IHG,159,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,"LUME Boutique Hotel, Autograph Collection",139,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Le Méridien Frankfurt,117,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2026-12-06,Lindenberg,175,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-06,Main Plaza | Suite Tower,94,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2026-12-06,"Numa Frankfurt Bloc - Medium Room, Stairs Access Only",119,2026-11-10T12:40:10
-Steigenberger Frankfurt,1,2,2026-12-06,Paragon Apartments - Junior Suite,327,2026-11-11T11:54:43
-Steigenberger Frankfurt,1,2,2026-12-06,"Roomers Frankfurt Central, Autograph Collection",110,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Ruby Louise Hotel Frankfurt by IHG,73,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,SAKS Urban Design Hotel Frankfurt,88,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Sofitel Frankfurt Opera,243,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Steigenberger Airport Hotel Frankfurt,76,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,Steigenberger Frankfurter Hof,168,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,The Doorman Welle Frankfurt am Main - Studio,100,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,The Westin Grand Frankfurt,166,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-06,VILLA FLORENTINA,78,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-06,Wyndham Grand Frankfurt,107,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-07,Adina Apartment Hotel Frankfurt Neue Oper,125,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-07,"Capri by Fraser, Frankfurt - Deluxe Studio",168,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-07,Citadines City Centre Frankfurt - Classic Double Room,188,2026-11-12T12:43:59
