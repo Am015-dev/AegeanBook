@@ -1,24 +1,4 @@
 query,nights,adults,day,hotel,price,fetched
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,2Behotel Kind Of Blue,175,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Alex Maastricht,175,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Amrâth Grand Hotel de l'Empereur,322,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Amrâth Hotel Bigarré,270,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Amrâth Hotel DuCasque,175,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,"Crowne Plaza Maastricht, an IHG Hotel",822,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Derlon Hotel Maastricht,175,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Hotel Beaumont,175,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Hotel Maison Maastricht Centrum - Handwritten Collection,175,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Hotel Sansa,175,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Kaboom Hotel,300,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Kruisherenhotel Maastricht,175,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Leonardo Boutique Hotel Maastricht City Center,175,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Maison Haas Hustinx & Sanctum Spa,175,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Stadsvilla met patio in centrum Maastricht,330,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,The Green Elephant Hostel & Spa,128,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Urban Residences Maastricht - Maisonette (2 Adults),386,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Van der Valk Hotel Maastricht,832,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,Van der Valk Hotel Maastricht-Maas,175,2026-11-15T16:18:09
-Amrâth Grand Hotel De L'Empereur,3,2,2026-12-11,WYCK-END boutique hotel,175,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-12,Alex Maastricht,236,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-12,Amrâth Grand Hotel de l'Empereur,196,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-12,Amrâth Hotel Bigarré,192,2026-11-15T16:18:09
@@ -199,38 +179,6 @@ Amrâth Grand Hotel De L'Empereur,3,2,2026-12-20,Van der Valk Hotel Maastricht,1
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-20,Van der Valk Hotel Maastricht-Maas,201,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-20,W Y C K - E N D boutique hotel - Deluxe Double Room,175,2026-11-15T16:18:09
 Amrâth Grand Hotel De L'Empereur,3,2,2026-12-20,WYCK-END boutique hotel,175,2026-11-15T16:18:09
-Steigenberger Frankfurt,1,2,2026-12-11,Adina Apartment Hotel Frankfurt Neue Oper,114,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,Boutique Kaiser - Hotel Apartments - Deluxe Studio,118,2026-11-12T12:43:59
-Steigenberger Frankfurt,1,2,2026-12-11,Boutique Kaiser - Hotel Apartments - Family Studio,232,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,Boutique Kaiser - Hotel Apartments - Superior Studio,125,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2026-12-11,Citadines City Centre Frankfurt - Classic Double Room,113,2026-11-12T12:43:59
-Steigenberger Frankfurt,1,2,2026-12-11,Frankfurt Marriott Hotel,289,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,Grandhotel Hessischer Hof,129,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,HAN Frankfurt 4 Bedrooms 8 Guests Group Stay,603,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-11,Hilton Frankfurt City Centre,130,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,Hotel Beethoven,343,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2026-12-11,Hotel Liebig,145,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,Hotel Motel One Frankfurt-Römer,141,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,Hotel NH Collection Frankfurt Spin Tower,109,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,Hotel Villa Orange,100,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2026-12-11,Hotel nhow Frankfurt,122,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,JW Marriott Hotel Frankfurt,285,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,"LUME Boutique Hotel, Autograph Collection",171,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,Le Méridien Frankfurt,109,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,Lindenberg,175,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-11,Main Plaza | Suite Tower,108,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2026-12-11,Paragon Apartments - Junior Suite,327,2026-11-11T11:54:43
-Steigenberger Frankfurt,1,2,2026-12-11,"Roomers Frankfurt Central, Autograph Collection",178,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,Ruby Louise Hotel Frankfurt by IHG,85,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,SAKS Urban Design Hotel Frankfurt,111,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,Sofitel Frankfurt Opera,359,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,Steigenberger Airport Hotel Frankfurt,74,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,Steigenberger Frankfurter Hof,209,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,The Doorman Welle Frankfurt am Main - Studio,126,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,The Westin Grand Frankfurt,241,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-11,VILLA FLORENTINA,82,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-11,Wyndham Grand Frankfurt,108,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-11,smartments Frankfurt Airport,59,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-12,Adina Apartment Hotel Frankfurt Neue Oper,116,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-12,Boutique Kaiser - Hotel Apartments - Deluxe Studio,118,2026-11-12T12:43:59
 Steigenberger Frankfurt,1,2,2026-12-12,Boutique Kaiser - Hotel Apartments - Family Studio,232,2026-11-15T11:58:59
@@ -259,9 +207,7 @@ Steigenberger Frankfurt,1,2,2026-12-12,Steigenberger Airport Hotel Frankfurt,74,
 Steigenberger Frankfurt,1,2,2026-12-12,Steigenberger Frankfurter Hof,181,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-12,The Doorman Welle Frankfurt am Main - Studio,126,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-12,The Westin Grand Frankfurt,146,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-12,VILLA FLORENTINA,120,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-12,Wyndham Grand Frankfurt,106,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-12,smartments Frankfurt Airport,64,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-13,Adina Apartment Hotel Frankfurt Neue Oper,101,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-13,Boutique Kaiser - Hotel Apartments - Family Studio,232,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-13,Boutique Kaiser - Hotel Apartments - Superior Studio,125,2026-11-14T11:30:03
@@ -281,7 +227,6 @@ Steigenberger Frankfurt,1,2,2026-12-13,Le Méridien Frankfurt,115,2026-11-14T11:
 Steigenberger Frankfurt,1,2,2026-12-13,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-13,Main Plaza | Suite Tower,94,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-13,"Numa Frankfurt Bloc - Medium Room, Stairs Access Only",92,2026-11-12T12:43:59
-Steigenberger Frankfurt,1,2,2026-12-13,Paragon Apartments - Junior Suite,327,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-13,"Roomers Frankfurt Central, Autograph Collection",107,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-13,Ruby Louise Hotel Frankfurt by IHG,62,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-13,SAKS Urban Design Hotel Frankfurt,95,2026-11-15T11:58:59
@@ -293,14 +238,12 @@ Steigenberger Frankfurt,1,2,2026-12-13,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2026-12-13,The Westin Grand Frankfurt,135,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-13,VILLA FLORENTINA,78,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-13,Wyndham Grand Frankfurt,103,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-13,smartments Frankfurt Airport,65,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-14,Adina Apartment Hotel Frankfurt Neue Oper,118,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-14,Boutique Kaiser - Hotel Apartments - Superior Studio,125,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-14,"Capri by Fraser, Frankfurt - Deluxe Studio",93,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-14,Frankfurt Marriott Hotel,116,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-14,Grandhotel Hessischer Hof,151,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-14,Hilton Frankfurt City Centre,146,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-14,Hotel Beethoven,137,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-14,Hotel Liebig,154,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-14,Hotel Motel One Frankfurt-Römer,101,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-14,Hotel NH Collection Frankfurt Spin Tower,115,2026-11-15T11:58:59
@@ -365,13 +308,11 @@ Steigenberger Frankfurt,1,2,2026-12-16,Hotel Schopenhauer Hof,124,2026-11-14T11:
 Steigenberger Frankfurt,1,2,2026-12-16,Hotel Villa Orange,116,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-16,Hotel nhow Frankfurt,130,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-16,JW Marriott Hotel Frankfurt,337,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-16,Kimpton Main Frankfurt by IHG,218,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-16,"LUME Boutique Hotel, Autograph Collection",237,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-16,LUXUS 5 Zi-Wohnung + Balkon in TOP-Lage FFM+KLIMA - Three-Bedroom Apartment,610,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-16,Le Méridien Frankfurt,144,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-16,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-16,Main Plaza | Suite Tower,94,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2026-12-16,Paragon Apartments - Junior Suite,327,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-16,"Roomers Frankfurt Central, Autograph Collection",192,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-16,Ruby Louise Hotel Frankfurt by IHG,116,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-16,SAKS Urban Design Hotel Frankfurt,111,2026-11-15T11:58:59
@@ -400,7 +341,6 @@ Steigenberger Frankfurt,1,2,2026-12-17,LUXUS 5 Zi-Wohnung + Balkon in TOP-Lage F
 Steigenberger Frankfurt,1,2,2026-12-17,Le Méridien Frankfurt,145,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-17,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-17,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-17,Paragon Apartments - Junior Suite,327,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-17,"Roomers Frankfurt Central, Autograph Collection",160,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-17,Ruby Louise Hotel Frankfurt by IHG,111,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-17,SAKS Urban Design Hotel Frankfurt,119,2026-11-15T11:58:59
@@ -443,13 +383,11 @@ Steigenberger Frankfurt,1,2,2026-12-18,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2026-12-18,The Westin Grand Frankfurt,142,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-18,VILLA FLORENTINA,86,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-18,Wyndham Grand Frankfurt,104,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-18,smartments Frankfurt Airport,62,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-19,Adina Apartment Hotel Frankfurt Neue Oper,114,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-19,Boutique Kaiser - Hotel Apartments - Deluxe Studio,118,2026-11-12T12:43:59
 Steigenberger Frankfurt,1,2,2026-12-19,Boutique Kaiser - Hotel Apartments - Family Studio,232,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-19,Boutique Kaiser - Hotel Apartments - Superior Studio,125,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-19,"Capri by Fraser, Frankfurt - Executive Studio",97,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-19,Citadines City Centre Frankfurt - Classic Double Room,84,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-19,Frankfurt Marriott Hotel,131,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-19,Grandhotel Hessischer Hof,205,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-19,Hilton Frankfurt City Centre,129,2026-11-15T11:58:59
@@ -474,7 +412,6 @@ Steigenberger Frankfurt,1,2,2026-12-19,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2026-12-19,The Westin Grand Frankfurt,146,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-19,VILLA FLORENTINA,99,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-19,Wyndham Grand Frankfurt,106,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-19,smartments Frankfurt Airport,60,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-20,Adina Apartment Hotel Frankfurt Neue Oper,102,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-20,Boutique Kaiser - Hotel Apartments - Deluxe Studio,118,2026-11-12T12:43:59
 Steigenberger Frankfurt,1,2,2026-12-20,Boutique Kaiser - Hotel Apartments - Family Studio,232,2026-11-15T11:58:59
@@ -494,7 +431,6 @@ Steigenberger Frankfurt,1,2,2026-12-20,"LUME Boutique Hotel, Autograph Collectio
 Steigenberger Frankfurt,1,2,2026-12-20,Le Méridien Frankfurt,116,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-20,Lindenberg,175,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-20,Main Plaza | Suite Tower,94,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2026-12-20,Paragon Apartments - Junior Suite,327,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-20,"Roomers Frankfurt Central, Autograph Collection",116,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-20,Ruby Louise Hotel Frankfurt by IHG,67,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-20,SAKS Urban Design Hotel Frankfurt,88,2026-11-15T11:58:59
@@ -506,7 +442,6 @@ Steigenberger Frankfurt,1,2,2026-12-20,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2026-12-20,The Westin Grand Frankfurt,141,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-20,VILLA FLORENTINA,75,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-20,Wyndham Grand Frankfurt,103,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-20,smartments Frankfurt Airport,64,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-21,Adina Apartment Hotel Frankfurt Neue Oper,112,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-21,Boutique Kaiser - Hotel Apartments - Deluxe Studio,118,2026-11-12T12:43:59
 Steigenberger Frankfurt,1,2,2026-12-21,Boutique Kaiser - Hotel Apartments - Family Studio,232,2026-11-15T11:58:59
@@ -527,7 +462,6 @@ Steigenberger Frankfurt,1,2,2026-12-21,"LUME Boutique Hotel, Autograph Collectio
 Steigenberger Frankfurt,1,2,2026-12-21,Le Méridien Frankfurt,113,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-21,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-21,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-21,Paragon Apartments - Junior Suite,327,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-21,"Roomers Frankfurt Central, Autograph Collection",160,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-21,Ruby Louise Hotel Frankfurt by IHG,96,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-21,SAKS Urban Design Hotel Frankfurt,111,2026-11-15T11:58:59
@@ -538,7 +472,6 @@ Steigenberger Frankfurt,1,2,2026-12-21,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2026-12-21,The Westin Grand Frankfurt,146,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-21,VILLA FLORENTINA,86,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-21,Wyndham Grand Frankfurt,95,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-21,smartments Frankfurt Airport,64,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-22,Adina Apartment Hotel Frankfurt Neue Oper,114,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-22,Boutique Kaiser - Hotel Apartments - Deluxe Studio,118,2026-11-12T12:43:59
 Steigenberger Frankfurt,1,2,2026-12-22,Boutique Kaiser - Hotel Apartments - Family Studio,232,2026-11-15T11:58:59
@@ -556,7 +489,6 @@ Steigenberger Frankfurt,1,2,2026-12-22,Hotel nhow Frankfurt,93,2026-11-15T11:58:
 Steigenberger Frankfurt,1,2,2026-12-22,JW Marriott Hotel Frankfurt,281,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-22,Kimpton Main Frankfurt by IHG,182,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-22,"LUME Boutique Hotel, Autograph Collection",162,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-22,LUXUS 5 Zi-Wohnung + Balkon in TOP-Lage FFM+KLIMA - Three-Bedroom Apartment,664,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-22,Le Méridien Frankfurt,154,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-22,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-22,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
@@ -572,7 +504,6 @@ Steigenberger Frankfurt,1,2,2026-12-22,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2026-12-22,The Westin Grand Frankfurt,146,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-22,VILLA FLORENTINA,80,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-22,Wyndham Grand Frankfurt,94,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-22,smartments Frankfurt Airport,65,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-23,Adina Apartment Hotel Frankfurt Neue Oper,111,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-23,Boutique Kaiser - Hotel Apartments - Deluxe Studio,118,2026-11-12T12:43:59
 Steigenberger Frankfurt,1,2,2026-12-23,Boutique Kaiser - Hotel Apartments - Family Studio,232,2026-11-15T11:58:59
@@ -592,7 +523,6 @@ Steigenberger Frankfurt,1,2,2026-12-23,"LUME Boutique Hotel, Autograph Collectio
 Steigenberger Frankfurt,1,2,2026-12-23,Le Méridien Frankfurt,151,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-23,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-23,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-23,Paragon Apartments - Junior Suite,327,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-23,"Roomers Frankfurt Central, Autograph Collection",139,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-23,Ruby Louise Hotel Frankfurt by IHG,96,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-23,SAKS Urban Design Hotel Frankfurt,111,2026-11-15T11:58:59
@@ -605,7 +535,6 @@ Steigenberger Frankfurt,1,2,2026-12-23,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2026-12-23,The Westin Grand Frankfurt,147,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-23,VILLA FLORENTINA,76,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-23,Wyndham Grand Frankfurt,93,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-23,smartments Frankfurt Airport,62,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-24,Adina Apartment Hotel Frankfurt Neue Oper,108,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-24,"Capri by Fraser, Frankfurt - Deluxe Studio",88,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-24,"Capri by Fraser, Frankfurt - Executive Studio",106,2026-11-13T12:14:00
@@ -625,7 +554,6 @@ Steigenberger Frankfurt,1,2,2026-12-24,"LUME Boutique Hotel, Autograph Collectio
 Steigenberger Frankfurt,1,2,2026-12-24,Le Méridien Frankfurt,151,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-24,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-24,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-24,Paragon Apartments - Junior Suite,327,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-24,"Roomers Frankfurt Central, Autograph Collection",139,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-24,Ruby Louise Hotel Frankfurt by IHG,73,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-24,SAKS Urban Design Hotel Frankfurt,116,2026-11-15T11:58:59
@@ -637,7 +565,6 @@ Steigenberger Frankfurt,1,2,2026-12-24,The Doorman Welle Frankfurt am Main - Sup
 Steigenberger Frankfurt,1,2,2026-12-24,The Westin Grand Frankfurt,143,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-24,VILLA FLORENTINA,94,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-24,Wyndham Grand Frankfurt,94,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-24,smartments Frankfurt Airport,64,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-25,Adina Apartment Hotel Frankfurt Neue Oper,94,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-25,Boutique Kaiser - Hotel Apartments - Deluxe Studio,79,2026-11-12T12:43:59
 Steigenberger Frankfurt,1,2,2026-12-25,Boutique Kaiser - Hotel Apartments - Family Studio,163,2026-11-15T11:58:59
@@ -658,7 +585,6 @@ Steigenberger Frankfurt,1,2,2026-12-25,"LUME Boutique Hotel, Autograph Collectio
 Steigenberger Frankfurt,1,2,2026-12-25,Le Méridien Frankfurt,114,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-25,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-25,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2026-12-25,Paragon Apartments - Junior Suite,327,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-25,Pension Seckbach - Two-Bedroom Apartment,35,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-25,"Roomers Frankfurt Central, Autograph Collection",136,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-25,Ruby Louise Hotel Frankfurt by IHG,72,2026-11-15T11:58:59
@@ -670,7 +596,6 @@ Steigenberger Frankfurt,1,2,2026-12-25,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2026-12-25,The Westin Grand Frankfurt,146,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-25,VILLA FLORENTINA,96,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-25,Wyndham Grand Frankfurt,93,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-25,smartments Frankfurt Airport,54,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-26,Adina Apartment Hotel Frankfurt Neue Oper,94,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-26,Boutique Kaiser - Hotel Apartments - Deluxe Studio,79,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-26,Boutique Kaiser - Hotel Apartments - Superior Studio,87,2026-11-13T12:14:00
@@ -701,7 +626,6 @@ Steigenberger Frankfurt,1,2,2026-12-26,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2026-12-26,The Westin Grand Frankfurt,147,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-26,VILLA FLORENTINA,95,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2026-12-26,Wyndham Grand Frankfurt,90,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-26,smartments Frankfurt Airport,60,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-27,Adina Apartment Hotel Frankfurt Neue Oper,101,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-27,Boutique Kaiser - Hotel Apartments - Deluxe Studio,79,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-27,Boutique Kaiser - Hotel Apartments - Superior Studio,87,2026-11-13T12:14:00
@@ -732,7 +656,6 @@ Steigenberger Frankfurt,1,2,2026-12-27,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2026-12-27,The Westin Grand Frankfurt,140,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-27,VILLA FLORENTINA,80,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-27,Wyndham Grand Frankfurt,87,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-27,smartments Frankfurt Airport,61,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-28,Adina Apartment Hotel Frankfurt Neue Oper,109,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-28,Boutique Kaiser - Hotel Apartments - Deluxe Studio,79,2026-11-12T12:43:59
 Steigenberger Frankfurt,1,2,2026-12-28,Boutique Kaiser - Hotel Apartments - Superior Studio,87,2026-11-13T12:14:00
@@ -765,7 +688,6 @@ Steigenberger Frankfurt,1,2,2026-12-28,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2026-12-28,The Westin Grand Frankfurt,146,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-28,VILLA FLORENTINA,84,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-28,Wyndham Grand Frankfurt,96,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-28,smartments Frankfurt Airport,60,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-29,Adina Apartment Hotel Frankfurt Neue Oper,118,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-29,Boutique Kaiser - Hotel Apartments - Deluxe Studio,79,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-29,Boutique Kaiser - Hotel Apartments - Superior Studio,87,2026-11-13T12:14:00
@@ -797,7 +719,6 @@ Steigenberger Frankfurt,1,2,2026-12-29,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2026-12-29,The Westin Grand Frankfurt,154,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-29,VILLA FLORENTINA,79,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-29,Wyndham Grand Frankfurt,90,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-29,smartments Frankfurt Airport,66,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-30,Adina Apartment Hotel Frankfurt Neue Oper,114,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-30,Boutique Kaiser - Hotel Apartments - Deluxe Studio,79,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-30,Boutique Kaiser - Hotel Apartments - Superior Studio,87,2026-11-13T12:14:00
@@ -827,11 +748,9 @@ Steigenberger Frankfurt,1,2,2026-12-30,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2026-12-30,The Westin Grand Frankfurt,146,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-30,VILLA FLORENTINA,97,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2026-12-30,Wyndham Grand Frankfurt,126,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2026-12-30,smartments Frankfurt Airport,69,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-31,Adina Apartment Hotel Frankfurt Neue Oper,255,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-31,Boutique Kaiser - Hotel Apartments - Family Studio,384,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-31,Boutique Kaiser - Hotel Apartments - Superior Studio,201,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2026-12-31,"Capri by Fraser, Frankfurt - Executive Studio",152,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2026-12-31,Delta Hotels by Marriott Frankfurt Offenbach,89,2026-11-12T12:43:59
 Steigenberger Frankfurt,1,2,2026-12-31,Frankfurt Marriott Hotel,130,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2026-12-31,Hilton Frankfurt City Centre,175,2026-11-15T11:58:59
@@ -879,7 +798,6 @@ Steigenberger Frankfurt,1,2,2027-01-01,LUXUS 5 Zi-Wohnung + Balkon in TOP-Lage F
 Steigenberger Frankfurt,1,2,2027-01-01,Le Méridien Frankfurt,105,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-01,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-01,Main Plaza | Suite Tower,94,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2027-01-01,Paragon Apartments - Junior Suite,262,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-01,"Roomers Frankfurt Central, Autograph Collection",168,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-01,Ruby Louise Hotel Frankfurt by IHG,85,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-01,SAKS Urban Design Hotel Frankfurt,89,2026-11-15T11:58:59
@@ -890,12 +808,10 @@ Steigenberger Frankfurt,1,2,2027-01-01,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2027-01-01,The Westin Grand Frankfurt,147,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-01,VILLA FLORENTINA,79,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-01,Wyndham Grand Frankfurt,93,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-01,smartments Frankfurt Airport,63,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-02,Adina Apartment Hotel Frankfurt Neue Oper,98,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-02,Boutique Kaiser - Hotel Apartments - Family Studio,163,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-02,"Capri by Fraser, Frankfurt - Deluxe Studio",98,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-02,"Capri by Fraser, Frankfurt - Executive Studio",105,2026-11-12T12:43:59
-Steigenberger Frankfurt,1,2,2027-01-02,Citadines City Centre Frankfurt - Classic Double Room,86,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-02,Citadines City Centre Frankfurt - Two-Bedroom Apartment,363,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-02,Frankfurt Marriott Hotel,137,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-02,Grandhotel Hessischer Hof,208,2026-11-14T11:30:03
@@ -922,7 +838,6 @@ Steigenberger Frankfurt,1,2,2027-01-02,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2027-01-02,The Westin Grand Frankfurt,149,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-02,VILLA FLORENTINA,77,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-02,Wyndham Grand Frankfurt,87,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-02,smartments Frankfurt Airport,64,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-03,Adina Apartment Hotel Frankfurt Neue Oper,101,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-03,Boutique Kaiser - Hotel Apartments - Deluxe Studio,79,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-03,Boutique Kaiser - Hotel Apartments - Superior Studio,87,2026-11-13T12:14:00
@@ -942,7 +857,6 @@ Steigenberger Frankfurt,1,2,2027-01-03,"LUME Boutique Hotel, Autograph Collectio
 Steigenberger Frankfurt,1,2,2027-01-03,Le Méridien Frankfurt,119,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-03,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-03,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-03,Paragon Apartments - Junior Suite,262,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-03,"Roomers Frankfurt Central, Autograph Collection",109,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-03,Ruby Louise Hotel Frankfurt by IHG,76,2026-11-12T12:43:59
 Steigenberger Frankfurt,1,2,2027-01-03,SAKS Urban Design Hotel Frankfurt,87,2026-11-15T11:58:59
@@ -955,7 +869,6 @@ Steigenberger Frankfurt,1,2,2027-01-03,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2027-01-03,The Westin Grand Frankfurt,141,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-03,VILLA FLORENTINA,75,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-03,Wyndham Grand Frankfurt,87,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-03,smartments Frankfurt Airport,63,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-04,Adina Apartment Hotel Frankfurt Neue Oper,108,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-04,Boutique Kaiser - Hotel Apartments - Family Studio,163,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-04,"Capri by Fraser, Frankfurt - Deluxe Studio",93,2026-11-15T11:58:59
@@ -974,7 +887,6 @@ Steigenberger Frankfurt,1,2,2027-01-04,"LUME Boutique Hotel, Autograph Collectio
 Steigenberger Frankfurt,1,2,2027-01-04,Le Méridien Frankfurt,113,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-04,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-04,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-04,Paragon Apartments - Junior Suite,262,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-04,"Roomers Frankfurt Central, Autograph Collection",138,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-04,Ruby Louise Hotel Frankfurt by IHG,84,2026-11-12T12:43:59
 Steigenberger Frankfurt,1,2,2027-01-04,SAKS Urban Design Hotel Frankfurt,112,2026-11-15T11:58:59
@@ -986,7 +898,6 @@ Steigenberger Frankfurt,1,2,2027-01-04,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2027-01-04,The Westin Grand Frankfurt,146,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-04,VILLA FLORENTINA,76,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-04,Wyndham Grand Frankfurt,108,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-04,smartments Frankfurt Airport,57,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-05,Adina Apartment Hotel Frankfurt Neue Oper,114,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-05,Boutique Kaiser - Hotel Apartments - Deluxe Studio,79,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-05,"Capri by Fraser, Frankfurt - Deluxe Studio",93,2026-11-15T11:58:59
@@ -1007,7 +918,6 @@ Steigenberger Frankfurt,1,2,2027-01-05,"LUME Boutique Hotel, Autograph Collectio
 Steigenberger Frankfurt,1,2,2027-01-05,Le Méridien Frankfurt,175,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-05,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-05,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-05,Paragon Apartments - Junior Suite,262,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-05,Pension Seckbach - Two-Bedroom Apartment,37,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-05,"Roomers Frankfurt Central, Autograph Collection",138,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-05,Ruby Louise Hotel Frankfurt by IHG,80,2026-11-15T11:58:59
@@ -1021,7 +931,6 @@ Steigenberger Frankfurt,1,2,2027-01-05,The Westin Grand Frankfurt,142,2026-11-15
 Steigenberger Frankfurt,1,2,2027-01-05,Tower Hotel Frankfurt,77,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-05,VILLA FLORENTINA,76,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-05,Wyndham Grand Frankfurt,106,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-05,smartments Frankfurt Airport,69,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-06,Adina Apartment Hotel Frankfurt Neue Oper,113,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-06,Boutique Kaiser - Hotel Apartments - Family Studio,163,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-06,"Capri by Fraser, Frankfurt - Deluxe Studio",93,2026-11-15T11:58:59
@@ -1041,7 +950,6 @@ Steigenberger Frankfurt,1,2,2027-01-06,"LUME Boutique Hotel, Autograph Collectio
 Steigenberger Frankfurt,1,2,2027-01-06,Le Méridien Frankfurt,149,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-06,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-06,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-06,Paragon Apartments - Junior Suite,262,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-06,"Roomers Frankfurt Central, Autograph Collection",139,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-06,Ruby Louise Hotel Frankfurt by IHG,85,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-06,SAKS Urban Design Hotel Frankfurt,112,2026-11-15T11:58:59
@@ -1055,7 +963,6 @@ Steigenberger Frankfurt,1,2,2027-01-06,The Westin Grand Frankfurt,151,2026-11-15
 Steigenberger Frankfurt,1,2,2027-01-06,Tower Hotel Frankfurt,77,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-06,VILLA FLORENTINA,81,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-06,Wyndham Grand Frankfurt,106,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-06,smartments Frankfurt Airport,57,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-07,Adina Apartment Hotel Frankfurt Neue Oper,114,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-07,Boutique Kaiser - Hotel Apartments - Deluxe Studio,79,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-07,"Capri by Fraser, Frankfurt - Deluxe Studio",93,2026-11-15T11:58:59
@@ -1076,7 +983,6 @@ Steigenberger Frankfurt,1,2,2027-01-07,"LUME Boutique Hotel, Autograph Collectio
 Steigenberger Frankfurt,1,2,2027-01-07,Le Méridien Frankfurt,144,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-07,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-07,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-07,Paragon Apartments - Junior Suite,262,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-07,"Roomers Frankfurt Central, Autograph Collection",138,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-07,Ruby Louise Hotel Frankfurt by IHG,93,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-07,SAKS Urban Design Hotel Frankfurt,112,2026-11-15T11:58:59
@@ -1088,7 +994,6 @@ Steigenberger Frankfurt,1,2,2027-01-07,The Westin Grand Frankfurt,141,2026-11-15
 Steigenberger Frankfurt,1,2,2027-01-07,Tower Hotel Frankfurt,83,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-07,VILLA FLORENTINA,76,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-07,Wyndham Grand Frankfurt,107,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-07,smartments Frankfurt Airport,64,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-08,Adina Apartment Hotel Frankfurt Neue Oper,100,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-08,Boutique Kaiser - Hotel Apartments - Family Studio,163,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-08,"Capri by Fraser, Frankfurt - Deluxe Studio",88,2026-11-15T11:58:59
@@ -1106,7 +1011,6 @@ Steigenberger Frankfurt,1,2,2027-01-08,"LUME Boutique Hotel, Autograph Collectio
 Steigenberger Frankfurt,1,2,2027-01-08,Le Méridien Frankfurt,99,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-08,Lindenberg,175,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-08,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-08,Paragon Apartments - Junior Suite,262,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-08,"Roomers Frankfurt Central, Autograph Collection",136,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-08,Ruby Louise Hotel Frankfurt by IHG,76,2026-11-12T12:43:59
 Steigenberger Frankfurt,1,2,2027-01-08,SAKS Urban Design Hotel Frankfurt,89,2026-11-15T11:58:59
@@ -1118,13 +1022,11 @@ Steigenberger Frankfurt,1,2,2027-01-08,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2027-01-08,The Westin Grand Frankfurt,123,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-08,VILLA FLORENTINA,77,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-08,Wyndham Grand Frankfurt,103,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-08,smartments Frankfurt Airport,64,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-09,Adina Apartment Hotel Frankfurt Neue Oper,102,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-09,Boutique Kaiser - Hotel Apartments - Family Studio,163,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-09,Boutique Kaiser - Hotel Apartments - Superior Studio,87,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-09,"Capri by Fraser, Frankfurt - Deluxe Studio",88,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-09,"Capri by Fraser, Frankfurt - Executive Studio",97,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-09,Citadines City Centre Frankfurt - Classic Double Room,86,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-09,Citadines City Centre Frankfurt - Two-Bedroom Apartment,334,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-09,Frankfurt Marriott Hotel,135,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-09,Grandhotel Hessischer Hof,208,2026-11-14T11:30:03
@@ -1150,7 +1052,6 @@ Steigenberger Frankfurt,1,2,2027-01-09,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2027-01-09,The Westin Grand Frankfurt,132,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-09,VILLA FLORENTINA,80,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-09,Wyndham Grand Frankfurt,103,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-09,smartments Frankfurt Airport,65,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-10,Adina Apartment Hotel Frankfurt Neue Oper,101,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-10,"Capri by Fraser, Frankfurt - Deluxe Studio",120,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-10,"Capri by Fraser, Frankfurt - Executive Studio",135,2026-11-13T12:14:00
@@ -1170,13 +1071,11 @@ Steigenberger Frankfurt,1,2,2027-01-10,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-10,Lux and Big Apartment,503,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-10,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-10,Numa Frankfurt Bloc,138,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2027-01-10,"Numa Frankfurt Bloc - Medium Room, Stairs Access Only",156,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-10,Pension Seckbach - Two-Bedroom Apartment,36,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-10,"Roomers Frankfurt Central, Autograph Collection",119,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-10,Ruby Louise Hotel Frankfurt by IHG,80,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-10,SAKS Urban Design Hotel Frankfurt,88,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-10,STAYERY Frankfurt Sachsenhausen,84,2026-11-12T12:43:59
-Steigenberger Frankfurt,1,2,2027-01-10,Scandic Frankfurt Museumsufer,100,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-10,Sofitel Frankfurt Opera,233,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-10,Steigenberger Airport Hotel Frankfurt,95,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-10,Steigenberger Frankfurter Hof,199,2026-11-15T11:58:59
@@ -1185,7 +1084,6 @@ Steigenberger Frankfurt,1,2,2027-01-10,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2027-01-10,The Westin Grand Frankfurt,189,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-10,VILLA FLORENTINA,77,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-10,Wyndham Grand Frankfurt,130,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-10,smartments Frankfurt Airport,124,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-11,Boutique Kaiser - Hotel Apartments - Family Studio,307,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-11,Boutique Kaiser - Hotel Apartments - Superior Studio,217,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-11,Frankfurt Marriott Hotel,492,2026-11-15T11:58:59
@@ -1201,8 +1099,6 @@ Steigenberger Frankfurt,1,2,2027-01-11,Kimpton Main Frankfurt by IHG,236,2026-11
 Steigenberger Frankfurt,1,2,2027-01-11,"LUME Boutique Hotel, Autograph Collection",285,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-11,LUXUS 5 Zi-Wohnung + Balkon in TOP-Lage FFM+KLIMA - Three-Bedroom Apartment,623,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-11,Le Méridien Frankfurt,238,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2027-01-11,Lindenberg,175,2026-11-11T11:54:43
-Steigenberger Frankfurt,1,2,2027-01-11,"Numa Frankfurt Bloc - Medium Room, Stairs Access Only",201,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-11,"Roomers Frankfurt Central, Autograph Collection",307,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-11,Ruby Louise Hotel Frankfurt by IHG,191,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-11,SAKS Urban Design Hotel Frankfurt,253,2026-11-15T11:58:59
@@ -1217,7 +1113,6 @@ Steigenberger Frankfurt,1,2,2027-01-11,Tower Hotel Frankfurt,103,2026-11-14T11:3
 Steigenberger Frankfurt,1,2,2027-01-11,VILLA FLORENTINA,249,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-11,Wyndham Grand Frankfurt,282,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-11,b'mine Frankfurt Airport,122,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-11,smartments Frankfurt Airport,156,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-12,Frankfurt Marriott Hotel,538,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-12,Hilton Frankfurt City Centre,316,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-12,Hotel Beethoven,249,2026-11-13T12:14:00
@@ -1245,7 +1140,6 @@ Steigenberger Frankfurt,1,2,2027-01-12,Tower Hotel Frankfurt,94,2026-11-14T11:30
 Steigenberger Frankfurt,1,2,2027-01-12,VILLA FLORENTINA,268,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-12,Wyndham Grand Frankfurt,323,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-12,b'mine Frankfurt Airport,137,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-12,smartments Frankfurt Airport,185,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-13,Boutique Kaiser - Hotel Apartments - Family Studio,383,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-13,Boutique Kaiser - Hotel Apartments - Superior Studio,331,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-13,Citadines City Centre Frankfurt - Classic Double Room,410,2026-11-15T11:58:59
@@ -1260,9 +1154,7 @@ Steigenberger Frankfurt,1,2,2027-01-13,IntercityHotel Frankfurt,256,2026-11-15T1
 Steigenberger Frankfurt,1,2,2027-01-13,JW Marriott Hotel Frankfurt,476,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-13,Kimpton Main Frankfurt by IHG,349,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-13,"LUME Boutique Hotel, Autograph Collection",373,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-13,LUXUS 5 Zi-Wohnung + Balkon in TOP-Lage FFM+KLIMA - Three-Bedroom Apartment,619,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-13,Le Méridien Frankfurt,295,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2027-01-13,Lindenberg,175,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-13,"Roomers Frankfurt Central, Autograph Collection",337,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-13,Ruby Louise Hotel Frankfurt by IHG,291,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-13,SAKS Urban Design Hotel Frankfurt,192,2026-11-15T11:58:59
@@ -1277,7 +1169,6 @@ Steigenberger Frankfurt,1,2,2027-01-13,Tower Hotel Frankfurt,94,2026-11-14T11:30
 Steigenberger Frankfurt,1,2,2027-01-13,VILLA FLORENTINA,285,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-13,Wyndham Grand Frankfurt,323,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-13,b'mine Frankfurt Airport,156,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-13,smartments Frankfurt Airport,149,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-14,Adina Apartment Hotel Frankfurt Neue Oper,303,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-14,Citadines City Centre Frankfurt - Classic Double Room,329,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-14,Frankfurt Marriott Hotel,435,2026-11-15T11:58:59
@@ -1290,7 +1181,6 @@ Steigenberger Frankfurt,1,2,2027-01-14,Hotel nhow Frankfurt,308,2026-11-15T11:58
 Steigenberger Frankfurt,1,2,2027-01-14,IntercityHotel Frankfurt,135,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-14,JW Marriott Hotel Frankfurt,396,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-14,"LUME Boutique Hotel, Autograph Collection",330,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-14,LUXUS 5 Zi-Wohnung + Balkon in TOP-Lage FFM+KLIMA - Three-Bedroom Apartment,619,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-14,Le Méridien Frankfurt,258,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-14,Lindenberg,175,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-14,"Roomers Frankfurt Central, Autograph Collection",232,2026-11-15T11:58:59
@@ -1306,7 +1196,6 @@ Steigenberger Frankfurt,1,2,2027-01-14,The Westin Grand Frankfurt,263,2026-11-15
 Steigenberger Frankfurt,1,2,2027-01-14,Tower Hotel Frankfurt,94,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-14,VILLA FLORENTINA,160,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-14,Wyndham Grand Frankfurt,323,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-14,smartments Frankfurt Airport,164,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-15,Adina Apartment Hotel Frankfurt Neue Oper,122,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-15,Boutique Kaiser - Hotel Apartments - Family Studio,307,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-15,Boutique Kaiser - Hotel Apartments - Superior Studio,217,2026-11-14T11:30:03
@@ -1337,7 +1226,6 @@ Steigenberger Frankfurt,1,2,2027-01-15,The Westin Grand Frankfurt,175,2026-11-15
 Steigenberger Frankfurt,1,2,2027-01-15,Tower Hotel Frankfurt,92,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-15,VILLA FLORENTINA,87,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-15,Wyndham Grand Frankfurt,173,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-15,smartments Frankfurt Airport,104,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-16,Adina Apartment Hotel Frankfurt Neue Oper,97,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-16,"Capri by Fraser, Frankfurt - Deluxe Studio",88,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-16,Citadines City Centre Frankfurt - Two-Bedroom Apartment,377,2026-11-15T11:58:59
@@ -1365,7 +1253,6 @@ Steigenberger Frankfurt,1,2,2027-01-16,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2027-01-16,The Westin Grand Frankfurt,142,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-16,VILLA FLORENTINA,75,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-16,Wyndham Grand Frankfurt,104,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-16,smartments Frankfurt Airport,112,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-17,Adina Apartment Hotel Frankfurt Neue Oper,101,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-17,Boutique Kaiser - Hotel Apartments - Family Studio,163,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-17,Citadines City Centre Frankfurt - Two-Bedroom Apartment,374,2026-11-13T12:14:00
@@ -1395,7 +1282,6 @@ Steigenberger Frankfurt,1,2,2027-01-17,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2027-01-17,The Westin Grand Frankfurt,138,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-17,VILLA FLORENTINA,88,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-17,Wyndham Grand Frankfurt,106,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-17,smartments Frankfurt Airport,73,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-18,Adina Apartment Hotel Frankfurt Neue Oper,115,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-18,"Capri by Fraser, Frankfurt - Deluxe Studio",93,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-18,"Capri by Fraser, Frankfurt - Executive Studio",108,2026-11-13T12:14:00
@@ -1412,7 +1298,6 @@ Steigenberger Frankfurt,1,2,2027-01-18,JW Marriott Hotel Frankfurt,262,2026-11-1
 Steigenberger Frankfurt,1,2,2027-01-18,Kimpton Main Frankfurt by IHG,178,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-18,"LUME Boutique Hotel, Autograph Collection",174,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-18,Le Méridien Frankfurt,135,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2027-01-18,Lindenberg,175,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-18,Main Plaza | Suite Tower,94,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-18,"Numa Frankfurt Bloc - Medium Room, Stairs Access Only",113,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-18,"Roomers Frankfurt Central, Autograph Collection",193,2026-11-15T11:58:59
@@ -1425,7 +1310,6 @@ Steigenberger Frankfurt,1,2,2027-01-18,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2027-01-18,The Westin Grand Frankfurt,243,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-18,VILLA FLORENTINA,91,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-18,Wyndham Grand Frankfurt,105,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-18,smartments Frankfurt Airport,71,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-19,Adina Apartment Hotel Frankfurt Neue Oper,128,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-19,"Capri by Fraser, Frankfurt - Executive Studio",122,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-19,Frankfurt Marriott Hotel,150,2026-11-15T11:58:59
@@ -1434,7 +1318,6 @@ Steigenberger Frankfurt,1,2,2027-01-19,Hilton Frankfurt City Centre,224,2026-11-
 Steigenberger Frankfurt,1,2,2027-01-19,Hotel Liebig,157,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-19,Hotel Motel One Frankfurt-Römer,83,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-19,Hotel NH Collection Frankfurt Spin Tower,157,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-19,Hotel nhow Frankfurt,130,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-19,JW Marriott Hotel Frankfurt,317,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-19,Kimpton Main Frankfurt by IHG,206,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-19,LIBERTINE LINDENBERG,88,2026-11-13T12:14:00
@@ -1454,7 +1337,6 @@ Steigenberger Frankfurt,1,2,2027-01-19,Steigenberger Frankfurter Hof,193,2026-11
 Steigenberger Frankfurt,1,2,2027-01-19,The Doorman Welle Frankfurt am Main - Studio,128,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-19,The Westin Grand Frankfurt,315,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-19,VILLA FLORENTINA,98,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2027-01-19,smartments Frankfurt Airport,88,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-20,Adina Apartment Hotel Frankfurt Neue Oper,119,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-20,"Capri by Fraser, Frankfurt - Deluxe Studio",104,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-20,"Capri by Fraser, Frankfurt - Executive Studio",120,2026-11-13T12:14:00
@@ -1484,7 +1366,6 @@ Steigenberger Frankfurt,1,2,2027-01-20,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2027-01-20,The Westin Grand Frankfurt,177,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-20,VILLA FLORENTINA,86,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-20,Wyndham Grand Frankfurt,150,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-20,smartments Frankfurt Airport,94,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-21,Adina Apartment Hotel Frankfurt Neue Oper,126,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-21,Boutique Kaiser - Hotel Apartments - Superior Studio,87,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-21,"Capri by Fraser, Frankfurt - Deluxe Studio",97,2026-11-14T11:30:03
@@ -1503,7 +1384,6 @@ Steigenberger Frankfurt,1,2,2027-01-21,JW Marriott Hotel Frankfurt,253,2026-11-1
 Steigenberger Frankfurt,1,2,2027-01-21,Kimpton Main Frankfurt by IHG,178,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-21,"LUME Boutique Hotel, Autograph Collection",161,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-21,Le Méridien Frankfurt,133,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2027-01-21,Lindenberg,175,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-21,Main Plaza | Suite Tower,94,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-21,"Numa Frankfurt Bloc - Medium Room, Stairs Access Only",116,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-21,"Roomers Frankfurt Central, Autograph Collection",155,2026-11-15T11:58:59
@@ -1516,7 +1396,6 @@ Steigenberger Frankfurt,1,2,2027-01-21,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2027-01-21,The Westin Grand Frankfurt,129,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-21,VILLA FLORENTINA,87,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-21,Wyndham Grand Frankfurt,109,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-21,smartments Frankfurt Airport,90,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-22,Adina Apartment Hotel Frankfurt Neue Oper,103,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-22,"Capri by Fraser, Frankfurt - Deluxe Studio",88,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-22,Citadines City Centre Frankfurt - Two-Bedroom Apartment,332,2026-11-13T12:14:00
@@ -1547,7 +1426,6 @@ Steigenberger Frankfurt,1,2,2027-01-22,Steigenberger Frankfurter Hof,132,2026-11
 Steigenberger Frankfurt,1,2,2027-01-22,The Doorman Welle Frankfurt am Main - Studio,126,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-22,The Westin Grand Frankfurt,116,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-22,VILLA FLORENTINA,76,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2027-01-22,smartments Frankfurt Airport,75,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-23,Adina Apartment Hotel Frankfurt Neue Oper,102,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-23,Boutique Kaiser - Hotel Apartments - Superior Studio,87,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-23,"Capri by Fraser, Frankfurt - Deluxe Studio",88,2026-11-14T11:30:03
@@ -1571,7 +1449,6 @@ Steigenberger Frankfurt,1,2,2027-01-23,"Numa Frankfurt Bloc - Medium Room, Stair
 Steigenberger Frankfurt,1,2,2027-01-23,"Roomers Frankfurt Central, Autograph Collection",156,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-23,Ruby Louise Hotel Frankfurt by IHG,79,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-23,SAKS Urban Design Hotel Frankfurt,99,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-23,Scandic Frankfurt Museumsufer,78,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-23,Sofitel Frankfurt Opera,222,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-23,Steigenberger Airport Hotel Frankfurt,73,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-23,Steigenberger Frankfurter Hof,133,2026-11-15T11:58:59
@@ -1581,7 +1458,6 @@ Steigenberger Frankfurt,1,2,2027-01-23,The Westin Grand Frankfurt,113,2026-11-15
 Steigenberger Frankfurt,1,2,2027-01-23,VILLA FLORENTINA,75,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-23,Wyndham Grand Frankfurt,103,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-23,flat2let Apartment 6 - Apartment,142,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-23,smartments Frankfurt Airport,83,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-24,Adina Apartment Hotel Frankfurt Neue Oper,101,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-24,"Capri by Fraser, Frankfurt - Deluxe Studio",88,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-24,Citadines City Centre Frankfurt - Two-Bedroom Apartment,330,2026-11-13T12:14:00
@@ -1610,7 +1486,6 @@ Steigenberger Frankfurt,1,2,2027-01-24,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2027-01-24,The Westin Grand Frankfurt,139,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-24,VILLA FLORENTINA,89,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-24,Wyndham Grand Frankfurt,103,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-24,smartments Frankfurt Airport,68,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-25,Adina Apartment Hotel Frankfurt Neue Oper,114,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-25,Boutique Kaiser - Hotel Apartments - Superior Studio,87,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-25,"Capri by Fraser, Frankfurt - Deluxe Studio",97,2026-11-15T11:58:59
@@ -1642,7 +1517,6 @@ Steigenberger Frankfurt,1,2,2027-01-25,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2027-01-25,The Westin Grand Frankfurt,176,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-25,Tower Hotel Frankfurt,83,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-25,VILLA FLORENTINA,87,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-25,smartments Frankfurt Airport,84,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-26,Adina Apartment Hotel Frankfurt Neue Oper,146,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-26,Citadines City Centre Frankfurt - Two-Bedroom Apartment,370,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-26,Frankfurt Marriott Hotel,184,2026-11-15T11:58:59
@@ -1670,7 +1544,6 @@ Steigenberger Frankfurt,1,2,2027-01-26,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2027-01-26,The Westin Grand Frankfurt,199,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-26,VILLA FLORENTINA,95,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-26,Wyndham Grand Frankfurt,213,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-26,smartments Frankfurt Airport,96,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-27,Adina Apartment Hotel Frankfurt Neue Oper,178,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-27,Boutique Kaiser - Hotel Apartments - Family Studio,162,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-27,Frankfurt Marriott Hotel,232,2026-11-15T11:58:59
@@ -1699,7 +1572,6 @@ Steigenberger Frankfurt,1,2,2027-01-27,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2027-01-27,The Westin Grand Frankfurt,319,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-27,VILLA FLORENTINA,97,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-27,Wyndham Grand Frankfurt,260,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-27,smartments Frankfurt Airport,127,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-28,Citadines City Centre Frankfurt - Classic Double Room,359,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-28,Citadines City Centre Frankfurt - Studio,358,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-28,Frankfurt Marriott Hotel,558,2026-11-15T11:58:59
@@ -1728,7 +1600,6 @@ Steigenberger Frankfurt,1,2,2027-01-28,VILLA FLORENTINA,268,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-28,Vital Hotel Frankfurt,193,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-28,Wyndham Grand Frankfurt,387,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-28,b'mine Frankfurt Airport,199,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-28,smartments Frankfurt Airport,265,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-29,Boutique Kaiser - Hotel Apartments - Family Studio,459,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-29,Boutique Kaiser - Hotel Apartments - Superior Studio,383,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-29,Citadines City Centre Frankfurt - Classic Double Room,711,2026-11-15T11:58:59
@@ -1744,7 +1615,6 @@ Steigenberger Frankfurt,1,2,2027-01-29,JW Marriott Hotel Frankfurt,478,2026-11-1
 Steigenberger Frankfurt,1,2,2027-01-29,Kimpton Main Frankfurt by IHG,405,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-29,"LUME Boutique Hotel, Autograph Collection",431,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-29,Le Méridien Frankfurt,426,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-29,Lindenberg,175,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-29,"Roomers Frankfurt Central, Autograph Collection",537,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-29,STAYERY Frankfurt Sachsenhausen,244,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-29,Sofitel Frankfurt Opera,521,2026-11-15T11:58:59
@@ -1784,7 +1654,6 @@ Steigenberger Frankfurt,1,2,2027-01-30,Tower Hotel Frankfurt,264,2026-11-15T11:5
 Steigenberger Frankfurt,1,2,2027-01-30,Vital Hotel Frankfurt,307,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-30,Wyndham Grand Frankfurt,450,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-30,b'mine Frankfurt Airport,173,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-30,smartments Frankfurt Airport,344,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-31,Boutique Kaiser - Hotel Apartments - Family Studio,459,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-31,Boutique Kaiser - Hotel Apartments - Superior Studio,383,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-01-31,Citadines City Centre Frankfurt - Classic Double Room,354,2026-11-12T12:43:59
@@ -1802,7 +1671,6 @@ Steigenberger Frankfurt,1,2,2027-01-31,Kimpton Main Frankfurt by IHG,403,2026-11
 Steigenberger Frankfurt,1,2,2027-01-31,"LUME Boutique Hotel, Autograph Collection",415,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-31,LUXUS 5 Zi-Wohnung + Balkon in TOP-Lage FFM+KLIMA - Three-Bedroom Apartment,620,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-31,Le Méridien Frankfurt,175,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-01-31,Lindenberg,175,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-01-31,"Roomers Frankfurt Central, Autograph Collection",455,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-31,Ruby Louise Hotel Frankfurt by IHG,296,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-31,STAYERY Frankfurt Sachsenhausen,225,2026-11-15T11:58:59
@@ -1813,7 +1681,6 @@ Steigenberger Frankfurt,1,2,2027-01-31,The Westin Grand Frankfurt,473,2026-11-15
 Steigenberger Frankfurt,1,2,2027-01-31,Tower Hotel Frankfurt,250,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-01-31,Wyndham Grand Frankfurt,379,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-01-31,b'mine Frankfurt Airport,141,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-01-31,smartments Frankfurt Airport,247,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-02-01,Frankfurt Marriott Hotel,478,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-01,Hilton Frankfurt City Centre,395,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-01,Hotel Liebig,276,2026-11-15T11:58:59
@@ -1826,7 +1693,6 @@ Steigenberger Frankfurt,1,2,2027-02-01,JW Marriott Hotel Frankfurt,523,2026-11-1
 Steigenberger Frankfurt,1,2,2027-02-01,"LUME Boutique Hotel, Autograph Collection",311,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-01,LUXUS 5 Zi-Wohnung + Balkon in TOP-Lage FFM+KLIMA - Three-Bedroom Apartment,620,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-01,Le Méridien Frankfurt,249,2026-11-14T11:30:03
-Steigenberger Frankfurt,1,2,2027-02-01,Lindenberg,175,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-02-01,"Roomers Frankfurt Central, Autograph Collection",302,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-01,Ruby Louise Hotel Frankfurt by IHG,272,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-01,SAKS Urban Design Hotel Frankfurt,306,2026-11-15T11:58:59
@@ -1840,14 +1706,12 @@ Steigenberger Frankfurt,1,2,2027-02-01,Tower Hotel Frankfurt,233,2026-11-15T11:5
 Steigenberger Frankfurt,1,2,2027-02-01,VILLA FLORENTINA,239,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-01,Wyndham Grand Frankfurt,441,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-02-01,b'mine Frankfurt Airport,238,2026-11-12T12:43:59
-Steigenberger Frankfurt,1,2,2027-02-01,smartments Frankfurt Airport,338,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-02-02,Adina Apartment Hotel Frankfurt Neue Oper,189,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-02,Boutique Kaiser - Hotel Apartments - Family Studio,458,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-02-02,Boutique Kaiser - Hotel Apartments - Superior Studio,383,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-02-02,"Capri by Fraser, Frankfurt - Deluxe Studio",178,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-02,Frankfurt Marriott Hotel,258,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-02,Hilton Frankfurt City Centre,395,2026-11-15T11:58:59
-Steigenberger Frankfurt,1,2,2027-02-02,Hotel Beethoven,125,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-02-02,Hotel Liebig,157,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-02,Hotel Motel One Frankfurt-Römer,116,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-02,Hotel NH Collection Frankfurt Spin Tower,191,2026-11-15T11:58:59
@@ -1871,7 +1735,6 @@ Steigenberger Frankfurt,1,2,2027-02-02,The Westin Grand Frankfurt,327,2026-11-15
 Steigenberger Frankfurt,1,2,2027-02-02,Tower Hotel Frankfurt,199,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-02,VILLA FLORENTINA,103,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-02-02,Wyndham Grand Frankfurt,222,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-02-02,smartments Frankfurt Airport,252,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-02-03,Adina Apartment Hotel Frankfurt Neue Oper,119,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-03,"Capri by Fraser, Frankfurt - Executive Studio",135,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-02-03,Frankfurt Marriott Hotel,260,2026-11-15T11:58:59
@@ -1901,7 +1764,6 @@ Steigenberger Frankfurt,1,2,2027-02-03,Tower Hotel Frankfurt,83,2026-11-14T11:30
 Steigenberger Frankfurt,1,2,2027-02-03,VILLA FLORENTINA,85,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-02-03,Victoria Hotel,49,2026-11-12T12:43:59
 Steigenberger Frankfurt,1,2,2027-02-03,Wyndham Grand Frankfurt,116,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-02-03,smartments Frankfurt Airport,166,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-02-04,Adina Apartment Hotel Frankfurt Neue Oper,108,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-04,Citadines City Centre Frankfurt - Two-Bedroom Apartment,298,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-02-04,Frankfurt Marriott Hotel,260,2026-11-15T11:58:59
@@ -1957,7 +1819,6 @@ Steigenberger Frankfurt,1,2,2027-02-05,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2027-02-05,The Westin Grand Frankfurt,159,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-05,VILLA FLORENTINA,80,2026-11-14T11:30:03
 Steigenberger Frankfurt,1,2,2027-02-05,Wyndham Grand Frankfurt,103,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-02-05,smartments Frankfurt Airport,95,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-02-06,Adina Apartment Hotel Frankfurt Neue Oper,94,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-06,"Capri by Fraser, Frankfurt - Deluxe Studio",97,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-06,"Capri by Fraser, Frankfurt - Executive Studio",104,2026-11-13T12:14:00
@@ -1986,7 +1847,6 @@ Steigenberger Frankfurt,1,2,2027-02-06,The Doorman Welle Frankfurt am Main - Stu
 Steigenberger Frankfurt,1,2,2027-02-06,The Westin Grand Frankfurt,138,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-06,VILLA FLORENTINA,79,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-02-06,Wyndham Grand Frankfurt,105,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-02-06,smartments Frankfurt Airport,79,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-02-07,Adina Apartment Hotel Frankfurt Neue Oper,94,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-07,"Capri by Fraser, Frankfurt - Deluxe Studio",98,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-07,Citadines City Centre Frankfurt - Two-Bedroom Apartment,336,2026-11-13T12:14:00
@@ -2016,7 +1876,6 @@ Steigenberger Frankfurt,1,2,2027-02-07,The Suite Garden Hotel - Deluxe Suite (4 
 Steigenberger Frankfurt,1,2,2027-02-07,The Westin Grand Frankfurt,142,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-07,VILLA FLORENTINA,88,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-02-07,Wyndham Grand Frankfurt,103,2026-11-13T12:14:00
-Steigenberger Frankfurt,1,2,2027-02-07,smartments Frankfurt Airport,83,2026-11-11T11:54:43
 Steigenberger Frankfurt,1,2,2027-02-08,Adina Apartment Hotel Frankfurt Neue Oper,108,2026-11-15T11:58:59
 Steigenberger Frankfurt,1,2,2027-02-08,Citadines City Centre Frankfurt - Two-Bedroom Apartment,335,2026-11-13T12:14:00
 Steigenberger Frankfurt,1,2,2027-02-08,Frankfurt Marriott Hotel,251,2026-11-15T11:58:59
