@@ -56484,3 +56484,7 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-04-20,FRA,ATH,economy,,,2026-12-15T13:27:04,1
 2027-04-27,FRA,ATH,economy,,,2026-12-15T13:27:04,1
 2027-04-28,FRA,ATH,economy,,,2026-12-15T13:27:04,1
+2027-05-01,ATH,FRA,economy,81.0,calendar,2026-12-15T13:34:43,1
+2027-05-09,ATH,FRA,economy,152.0,calendar,2026-12-15T13:34:43,1
+2027-05-10,ATH,FRA,economy,81.0,calendar,2026-12-15T13:34:43,1
+2027-05-11,ATH,FRA,economy,81.0,calendar,2026-12-15T13:34:43,1
