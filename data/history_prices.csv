@@ -160722,3 +160722,5 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-07-21,ZRH,ATH,business,751.0,day search,2026-12-15T13:09:23,1
 2027-03-05,FRA,ATH,business,612.0,calendar,2026-12-15T13:21:38,1
 2027-03-09,FRA,ATH,business,363.0,calendar,2026-12-15T13:21:38,1
+2027-03-01,ATH,FRA,business,,,2026-12-15T13:21:36,1
+2027-03-02,ATH,FRA,business,,,2026-12-15T13:21:36,1
