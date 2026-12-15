@@ -160929,3 +160929,13 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-05-05,FRA,ATH,economy,,,2026-12-15T13:27:06,1
 2027-05-06,FRA,ATH,economy,,,2026-12-15T13:27:06,1
 2027-05-11,FRA,ATH,economy,,,2026-12-15T13:27:06,1
+2027-05-05,FRA,ATH,economy,193.0,calendar,2026-12-15T13:34:40,1
+2027-05-06,FRA,ATH,economy,193.0,calendar,2026-12-15T13:34:40,1
+2027-05-11,FRA,ATH,economy,90.0,calendar,2026-12-15T13:34:40,1
+2027-05-15,FRA,ATH,business,363.0,calendar,2026-12-15T13:34:40,1
+2027-05-16,FRA,ATH,business,276.0,calendar,2026-12-15T13:34:40,1
+2027-05-17,FRA,ATH,business,276.0,calendar,2026-12-15T13:34:40,1
+2027-05-18,FRA,ATH,business,276.0,calendar,2026-12-15T13:34:40,1
+2027-05-19,FRA,ATH,business,276.0,calendar,2026-12-15T13:34:40,1
+2027-05-20,FRA,ATH,business,276.0,calendar,2026-12-15T13:34:40,1
+2027-05-21,FRA,ATH,business,363.0,calendar,2026-12-15T13:34:40,1
