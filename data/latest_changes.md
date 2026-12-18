@@ -1,30 +1,4 @@
-# What changed on 17 Dec 2026
-
-## Cheaper fares (13)
-- ATH → FCO, Sat 13 Feb, business: €463 → €170 (−€293)
-- ATH → FCO, Wed 27 Jan, business: €270 → €170 (−€100)
-- ATH → FCO, Fri 29 Jan, business: €270 → €170 (−€100)
-- ATH → FCO, Sat 06 Feb, business: €270 → €170 (−€100)
-- ATH → VIE, Sun 17 Jan, economy: €170 → €73 (−€97)
-- ATH → VIE, Sat 19 Dec, economy: €265 → €196 (−€69)
-- ATH → FCO, Thu 04 Feb, business: €270 → €210 (−€60)
-- ATH → FCO, Fri 25 Dec, business: €235 → €195 (−€40)
-- HER → ATH, Thu 14 Jan, economy: €45 → €28 (−€17)
-- ATH → FRA, Sat 19 Jun, economy: €86 → €71 (−€15)
-- RHO → SKG, Sun 28 Feb, economy: €88 → €75 (−€13)
-- RHO → SKG, Mon 04 Jan, economy: €109 → €98 (−€11)
-- HER → ATH, Wed 13 Jan, economy: €37 → €28 (−€9)
-
-## Dearer fares (9)
-- ATH → FCO, Sun 20 Dec, business: €295 → €485 (+€190)
-- ATH → FCO, Wed 06 Jan, business: €295 → €485 (+€190)
-- ATH → FCO, Thu 24 Dec, business: €235 → €295 (+€60)
-- ATH → FCO, Thu 31 Dec, business: €235 → €295 (+€60)
-- ATH → FRA, Tue 03 Aug, economy: €137 → €168 (+€31)
-- RHO → SKG, Fri 12 Mar, economy: €98 → €123 (+€25)
-- ATH → FRA, Mon 14 Jun, economy: €71 → €86 (+€15)
-- RHO → SKG, Thu 18 Feb, economy: €75 → €88 (+€13)
-- HER → ATH, Tue 02 Feb, economy: €37 → €45 (+€8)
+# What changed on 18 Dec 2026
 
 ## Award seats gone (1)
 - FRA → ATH, Fri 01 Oct, business: was 16,935 miles
