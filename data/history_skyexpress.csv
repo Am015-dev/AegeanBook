@@ -61588,3 +61588,13 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-02-16,FRA,ATH,economy,79.0,calendar,2026-12-18T10:33:34,1
 2027-02-17,FRA,ATH,economy,79.0,calendar,2026-12-18T10:33:34,1
 2027-03-18,FRA,ATH,economy,,,2026-12-18T10:33:34,1
+2027-03-18,HER,ATH,economy,,probe,2026-12-18T10:36:44,1
+2027-03-18,HER,SKG,economy,,probe,2026-12-18T10:36:44,1
+2027-03-18,JMK,ATH,economy,,probe,2026-12-18T10:36:44,1
+2027-03-18,JTR,ATH,economy,,probe,2026-12-18T10:36:44,1
+2027-03-18,RHO,ATH,economy,,probe,2026-12-18T10:36:44,1
+2027-03-18,RHO,SKG,economy,,probe,2026-12-18T10:36:44,1
+2027-03-18,SKG,ATH,economy,,probe,2026-12-18T10:36:44,1
+2027-03-18,SKG,HER,economy,,probe,2026-12-18T10:36:44,1
+2027-03-18,SKG,RHO,economy,,probe,2026-12-18T10:36:44,1
+2027-03-18,TLV,ATH,economy,,probe,2026-12-18T10:36:44,1
