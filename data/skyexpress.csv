@@ -1,5 +1,4 @@
 day,orig,dest,cabin,price,source,fetched,nonstop
-2026-12-21,ATH,BER,economy,,probe,2026-12-20T10:23:36,1
 2026-12-22,ATH,BER,economy,,probe,2026-12-20T10:23:36,1
 2026-12-23,ATH,BER,economy,,probe,2026-12-20T10:23:36,1
 2026-12-24,ATH,BER,economy,,probe,2026-12-20T10:23:36,1
@@ -89,7 +88,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,ATH,BER,economy,,probe,2026-12-20T10:23:36,1
 2027-03-19,ATH,BER,economy,,probe,2026-12-20T10:23:36,1
 2027-03-20,ATH,BER,economy,,probe,2026-12-20T10:23:36,1
-2026-12-21,ATH,CAI,economy,,,2026-12-20T10:23:36,1
 2026-12-22,ATH,CAI,economy,,,2026-12-20T10:23:36,1
 2026-12-23,ATH,CAI,economy,,,2026-12-20T10:23:36,1
 2026-12-24,ATH,CAI,economy,,,2026-12-20T10:23:36,1
@@ -228,7 +226,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-05-06,ATH,CAI,economy,,,2026-12-20T10:23:36,1
 2027-05-07,ATH,CAI,economy,,,2026-12-20T10:23:36,1
 2027-05-08,ATH,CAI,economy,,,2026-12-20T10:23:36,1
-2026-12-21,ATH,CHQ,economy,,probe,2026-12-20T10:23:36,1
 2026-12-22,ATH,CHQ,economy,,probe,2026-12-20T10:23:36,1
 2026-12-23,ATH,CHQ,economy,,probe,2026-12-20T10:23:36,1
 2026-12-24,ATH,CHQ,economy,,probe,2026-12-20T10:23:36,1
@@ -318,7 +315,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,ATH,CHQ,economy,,probe,2026-12-20T10:23:36,1
 2027-03-19,ATH,CHQ,economy,,probe,2026-12-20T10:23:36,1
 2027-03-20,ATH,CHQ,economy,,probe,2026-12-20T10:23:36,1
-2026-12-21,ATH,FRA,economy,103.0,day search,2026-12-20T10:23:36,1
 2026-12-22,ATH,FRA,economy,,,2026-12-20T10:23:36,1
 2026-12-23,ATH,FRA,economy,,,2026-12-20T10:23:36,1
 2026-12-24,ATH,FRA,economy,103.0,day search,2026-12-20T10:23:36,1
@@ -572,7 +568,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-08-29,ATH,FRA,economy,,,2026-12-20T10:23:36,1
 2027-08-30,ATH,FRA,economy,,,2026-12-20T10:23:36,1
 2027-08-31,ATH,FRA,economy,,,2026-12-20T10:23:36,1
-2026-12-21,ATH,HER,economy,,probe,2026-12-20T10:23:36,1
 2026-12-22,ATH,HER,economy,,probe,2026-12-20T10:23:36,1
 2026-12-23,ATH,HER,economy,,probe,2026-12-20T10:23:36,1
 2026-12-24,ATH,HER,economy,,probe,2026-12-20T10:23:36,1
@@ -662,7 +657,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,ATH,HER,economy,,probe,2026-12-20T10:23:36,1
 2027-03-19,ATH,HER,economy,,probe,2026-12-20T10:23:36,1
 2027-03-20,ATH,HER,economy,,probe,2026-12-20T10:23:36,1
-2026-12-21,ATH,JMK,economy,,probe,2026-12-20T10:23:36,1
 2026-12-22,ATH,JMK,economy,,probe,2026-12-20T10:23:36,1
 2026-12-23,ATH,JMK,economy,,probe,2026-12-20T10:23:36,1
 2026-12-24,ATH,JMK,economy,,probe,2026-12-20T10:23:36,1
@@ -752,7 +746,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,ATH,JMK,economy,,probe,2026-12-20T10:23:36,1
 2027-03-19,ATH,JMK,economy,,probe,2026-12-20T10:23:36,1
 2027-03-20,ATH,JMK,economy,,probe,2026-12-20T10:23:36,1
-2026-12-21,ATH,JTR,economy,,probe,2026-12-20T10:23:36,1
 2026-12-22,ATH,JTR,economy,,probe,2026-12-20T10:23:36,1
 2026-12-23,ATH,JTR,economy,,probe,2026-12-20T10:23:36,1
 2026-12-24,ATH,JTR,economy,,probe,2026-12-20T10:23:36,1
@@ -842,7 +835,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,ATH,JTR,economy,,probe,2026-12-20T10:23:36,1
 2027-03-19,ATH,JTR,economy,,probe,2026-12-20T10:23:36,1
 2027-03-20,ATH,JTR,economy,,probe,2026-12-20T10:23:36,1
-2026-12-21,ATH,RHO,economy,,probe,2026-12-20T10:23:36,1
 2026-12-22,ATH,RHO,economy,,probe,2026-12-20T10:23:36,1
 2026-12-23,ATH,RHO,economy,,probe,2026-12-20T10:23:36,1
 2026-12-24,ATH,RHO,economy,,probe,2026-12-20T10:23:36,1
@@ -932,7 +924,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,ATH,RHO,economy,,probe,2026-12-20T10:23:36,1
 2027-03-19,ATH,RHO,economy,,probe,2026-12-20T10:23:36,1
 2027-03-20,ATH,RHO,economy,,probe,2026-12-20T10:23:36,1
-2026-12-21,ATH,SKG,economy,,probe,2026-12-20T10:23:36,1
 2026-12-22,ATH,SKG,economy,,probe,2026-12-20T10:23:36,1
 2026-12-23,ATH,SKG,economy,,probe,2026-12-20T10:23:36,1
 2026-12-24,ATH,SKG,economy,,probe,2026-12-20T10:23:36,1
@@ -1022,7 +1013,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,ATH,SKG,economy,,probe,2026-12-20T10:23:36,1
 2027-03-19,ATH,SKG,economy,,probe,2026-12-20T10:23:36,1
 2027-03-20,ATH,SKG,economy,,probe,2026-12-20T10:23:36,1
-2026-12-21,ATH,SMI,economy,,probe,2026-12-19T10:06:48,1
 2026-12-22,ATH,SMI,economy,,probe,2026-12-19T10:06:48,1
 2026-12-23,ATH,SMI,economy,,probe,2026-12-19T10:06:48,1
 2026-12-24,ATH,SMI,economy,,probe,2026-12-19T10:06:48,1
@@ -1276,7 +1266,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-08-29,ATH,SMI,economy,,probe,2026-12-19T10:06:48,1
 2027-08-30,ATH,SMI,economy,,probe,2026-12-19T10:06:48,1
 2027-08-31,ATH,SMI,economy,,probe,2026-12-19T10:06:48,1
-2026-12-21,ATH,TBS,economy,,probe,2026-12-19T10:06:48,1
 2026-12-22,ATH,TBS,economy,,probe,2026-12-19T10:06:48,1
 2026-12-23,ATH,TBS,economy,,probe,2026-12-19T10:06:48,1
 2026-12-24,ATH,TBS,economy,,probe,2026-12-19T10:06:48,1
@@ -1468,7 +1457,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-06-28,ATH,TBS,economy,,probe,2026-12-19T10:06:48,1
 2027-06-29,ATH,TBS,economy,,probe,2026-12-19T10:06:48,1
 2027-06-30,ATH,TBS,economy,,probe,2026-12-19T10:06:48,1
-2026-12-21,ATH,TLV,economy,,probe,2026-12-19T10:06:48,1
 2026-12-22,ATH,TLV,economy,,probe,2026-12-19T10:06:48,1
 2026-12-23,ATH,TLV,economy,,probe,2026-12-19T10:06:48,1
 2026-12-24,ATH,TLV,economy,,probe,2026-12-19T10:06:48,1
@@ -1557,7 +1545,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-17,ATH,TLV,economy,,probe,2026-12-19T10:06:48,1
 2027-03-18,ATH,TLV,economy,,probe,2026-12-19T10:06:48,1
 2027-03-19,ATH,TLV,economy,,probe,2026-12-19T10:06:48,1
-2026-12-21,BER,ATH,economy,,probe,2026-12-17T11:00:26,1
 2026-12-22,BER,ATH,economy,,probe,2026-12-17T11:00:26,1
 2026-12-23,BER,ATH,economy,,probe,2026-12-17T11:00:26,1
 2026-12-24,BER,ATH,economy,,probe,2026-12-17T11:00:26,1
@@ -1644,7 +1631,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-15,BER,ATH,economy,,probe,2026-12-17T11:00:26,1
 2027-03-16,BER,ATH,economy,,probe,2026-12-17T11:00:26,1
 2027-03-17,BER,ATH,economy,,probe,2026-12-17T11:00:26,1
-2026-12-21,CAI,ATH,economy,,probe,2026-12-16T00:44:14,1
 2026-12-22,CAI,ATH,economy,,probe,2026-12-16T00:44:14,1
 2026-12-23,CAI,ATH,economy,,probe,2026-12-16T00:44:14,1
 2026-12-24,CAI,ATH,economy,,probe,2026-12-16T00:44:14,1
@@ -1790,7 +1776,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-05-13,CAI,ATH,economy,,probe,2026-12-16T00:44:14,1
 2027-05-14,CAI,ATH,economy,,probe,2026-12-16T00:44:14,1
 2027-05-15,CAI,ATH,economy,,probe,2026-12-16T00:44:14,1
-2026-12-21,CHQ,ATH,economy,117.0,day search,2026-12-16T00:44:14,1
 2026-12-22,CHQ,ATH,economy,,,2026-12-16T00:44:14,1
 2026-12-23,CHQ,ATH,economy,197.0,day search,2026-12-16T00:44:14,1
 2026-12-24,CHQ,ATH,economy,104.0,day search,2026-12-16T00:44:14,1
@@ -1876,7 +1861,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-14,CHQ,ATH,economy,48.0,day search,2026-12-16T00:44:14,1
 2027-03-15,CHQ,ATH,economy,,,2026-12-16T00:44:14,1
 2027-03-16,CHQ,ATH,economy,74.0,day search,2026-12-16T00:44:14,1
-2026-12-21,FRA,ATH,economy,,,2026-12-20T10:08:40,1
 2026-12-22,FRA,ATH,economy,147.0,day search,2026-12-20T10:08:40,1
 2026-12-23,FRA,ATH,economy,225.0,day search,2026-12-20T10:08:40,1
 2026-12-24,FRA,ATH,economy,313.0,day search,2026-12-20T10:08:40,1
@@ -2137,7 +2121,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-09-05,FRA,ATH,economy,,probe,2026-12-12T19:41:26,1
 2027-09-06,FRA,ATH,economy,85.0,day search,2026-12-16T00:44:14,1
 2027-09-07,FRA,ATH,economy,85.0,day search,2026-12-16T00:44:14,1
-2026-12-21,HER,ATH,economy,134.0,calendar,2026-12-20T10:25:14,1
 2026-12-22,HER,ATH,economy,134.0,calendar,2026-12-20T10:25:14,1
 2026-12-23,HER,ATH,economy,134.0,calendar,2026-12-20T10:25:14,1
 2026-12-24,HER,ATH,economy,103.0,calendar,2026-12-20T10:25:14,1
@@ -2227,7 +2210,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,HER,ATH,economy,,,2026-12-20T10:25:14,1
 2027-03-19,HER,ATH,economy,,,2026-12-20T10:25:14,1
 2027-03-20,HER,ATH,economy,41.0,day search,2026-12-20T10:25:14,1
-2026-12-21,HER,SKG,economy,,,2026-12-20T10:25:14,1
 2026-12-22,HER,SKG,economy,,,2026-12-20T10:25:14,1
 2026-12-23,HER,SKG,economy,,,2026-12-20T10:25:14,1
 2026-12-24,HER,SKG,economy,,,2026-12-20T10:25:14,1
@@ -2317,7 +2299,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,HER,SKG,economy,76.0,calendar,2026-12-20T10:25:14,1
 2027-03-19,HER,SKG,economy,114.0,calendar,2026-12-20T10:25:14,1
 2027-03-20,HER,SKG,economy,71.0,calendar,2026-12-20T10:25:14,1
-2026-12-21,JMK,ATH,economy,,probe,2026-12-20T10:25:14,1
 2026-12-22,JMK,ATH,economy,,probe,2026-12-20T10:25:14,1
 2026-12-23,JMK,ATH,economy,,probe,2026-12-20T10:25:14,1
 2026-12-24,JMK,ATH,economy,,probe,2026-12-20T10:25:14,1
@@ -2407,7 +2388,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,JMK,ATH,economy,,probe,2026-12-20T10:25:14,1
 2027-03-19,JMK,ATH,economy,,probe,2026-12-20T10:25:14,1
 2027-03-20,JMK,ATH,economy,,probe,2026-12-20T10:25:14,1
-2026-12-21,JTR,ATH,economy,149.0,calendar,2026-12-20T10:25:14,1
 2026-12-22,JTR,ATH,economy,194.0,calendar,2026-12-20T10:25:14,1
 2026-12-23,JTR,ATH,economy,194.0,calendar,2026-12-20T10:25:14,1
 2026-12-24,JTR,ATH,economy,128.0,calendar,2026-12-20T10:25:14,1
@@ -2497,7 +2477,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,JTR,ATH,economy,70.0,day search,2026-12-20T10:25:14,1
 2027-03-19,JTR,ATH,economy,70.0,day search,2026-12-20T10:25:14,1
 2027-03-20,JTR,ATH,economy,,,2026-12-20T10:25:14,1
-2026-12-21,RHO,ATH,economy,,,2026-12-20T10:25:14,1
 2026-12-22,RHO,ATH,economy,,,2026-12-20T10:25:14,1
 2026-12-23,RHO,ATH,economy,,,2026-12-20T10:25:14,1
 2026-12-24,RHO,ATH,economy,,,2026-12-20T10:25:14,1
@@ -2587,7 +2566,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,RHO,ATH,economy,57.0,calendar,2026-12-20T10:25:14,1
 2027-03-19,RHO,ATH,economy,57.0,calendar,2026-12-20T10:25:14,1
 2027-03-20,RHO,ATH,economy,49.0,calendar,2026-12-20T10:25:14,1
-2026-12-21,RHO,SKG,economy,200.0,calendar,2026-12-20T10:25:14,1
 2026-12-22,RHO,SKG,economy,200.0,calendar,2026-12-20T10:25:14,1
 2026-12-23,RHO,SKG,economy,,,2026-12-20T10:25:14,1
 2026-12-24,RHO,SKG,economy,200.0,calendar,2026-12-20T10:25:14,1
@@ -2677,7 +2655,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,RHO,SKG,economy,,,2026-12-20T10:25:14,1
 2027-03-19,RHO,SKG,economy,,,2026-12-20T10:25:14,1
 2027-03-20,RHO,SKG,economy,,,2026-12-20T10:25:14,1
-2026-12-21,SKG,ATH,economy,,probe,2026-12-20T10:25:14,1
 2026-12-22,SKG,ATH,economy,,probe,2026-12-20T10:25:14,1
 2026-12-23,SKG,ATH,economy,,probe,2026-12-20T10:25:14,1
 2026-12-24,SKG,ATH,economy,,probe,2026-12-20T10:25:14,1
@@ -2767,7 +2744,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,SKG,ATH,economy,,probe,2026-12-20T10:25:14,1
 2027-03-19,SKG,ATH,economy,,probe,2026-12-20T10:25:14,1
 2027-03-20,SKG,ATH,economy,,probe,2026-12-20T10:25:14,1
-2026-12-21,SKG,HER,economy,,,2026-12-20T10:25:14,1
 2026-12-22,SKG,HER,economy,,,2026-12-20T10:25:14,1
 2026-12-23,SKG,HER,economy,,,2026-12-20T10:25:14,1
 2026-12-24,SKG,HER,economy,,,2026-12-20T10:25:14,1
@@ -2857,7 +2833,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-18,SKG,HER,economy,,,2026-12-20T10:25:14,1
 2027-03-19,SKG,HER,economy,,probe,2026-12-19T10:08:50,1
 2027-03-20,SKG,HER,economy,,,2026-12-20T10:25:14,1
-2026-12-21,SKG,RHO,economy,,probe,2026-12-19T10:08:50,1
 2026-12-22,SKG,RHO,economy,,probe,2026-12-19T10:08:50,1
 2026-12-23,SKG,RHO,economy,,probe,2026-12-19T10:08:50,1
 2026-12-24,SKG,RHO,economy,,probe,2026-12-19T10:08:50,1
@@ -2946,7 +2921,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-17,SKG,RHO,economy,,probe,2026-12-19T10:08:50,1
 2027-03-18,SKG,RHO,economy,,probe,2026-12-19T10:08:50,1
 2027-03-19,SKG,RHO,economy,,probe,2026-12-19T10:08:50,1
-2026-12-21,SMI,ATH,economy,,probe,2026-12-19T10:08:50,1
 2026-12-22,SMI,ATH,economy,,probe,2026-12-19T10:08:50,1
 2026-12-23,SMI,ATH,economy,,probe,2026-12-19T10:08:50,1
 2026-12-24,SMI,ATH,economy,,probe,2026-12-19T10:08:50,1
@@ -3207,7 +3181,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-09-05,SMI,ATH,economy,,probe,2026-12-19T10:08:50,1
 2027-09-06,SMI,ATH,economy,,probe,2026-12-19T10:08:50,1
 2027-09-07,SMI,ATH,economy,,probe,2026-12-19T10:08:50,1
-2026-12-21,TBS,ATH,economy,,probe,2026-12-19T10:08:50,1
 2026-12-22,TBS,ATH,economy,,probe,2026-12-19T10:08:50,1
 2026-12-23,TBS,ATH,economy,,probe,2026-12-19T10:08:50,1
 2026-12-24,TBS,ATH,economy,,probe,2026-12-19T10:08:50,1
@@ -3406,7 +3379,6 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-07-05,TBS,ATH,economy,,probe,2026-12-19T10:08:50,1
 2027-07-06,TBS,ATH,economy,,probe,2026-12-19T10:08:50,1
 2027-07-07,TBS,ATH,economy,,probe,2026-12-19T10:08:50,1
-2026-12-21,TLV,ATH,economy,,probe,2026-12-19T10:08:50,1
 2026-12-22,TLV,ATH,economy,,probe,2026-12-19T10:08:50,1
 2026-12-23,TLV,ATH,economy,,probe,2026-12-19T10:08:50,1
 2026-12-24,TLV,ATH,economy,,probe,2026-12-19T10:08:50,1
