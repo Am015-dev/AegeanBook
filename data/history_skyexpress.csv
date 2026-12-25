@@ -67530,3 +67530,4 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-09-07,FRA,ATH,economy,86.0,calendar,2026-12-24T11:31:42,1
 2027-02-19,FRA,ATH,economy,79.0,day search,2026-12-24T11:31:42,1
 2027-06-30,FRA,ATH,economy,121.0,day search,2026-12-24T11:31:42,1
+2027-02-19,FRA,ATH,economy,,probe,2026-12-25T11:31:39,1
