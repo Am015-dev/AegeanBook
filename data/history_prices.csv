@@ -194474,3 +194474,5 @@ day,orig,dest,cabin,price,source,fetched,nonstop
 2027-03-25,FCO,ATH,economy,,probe,2026-12-25T11:32:24,1
 2027-03-24,FCO,ATH,business,,,2026-12-25T11:32:24,1
 2027-03-25,FCO,ATH,business,,,2026-12-25T11:32:24,1
+2027-03-25,IST,FRA,economy,,probe,2026-12-25T11:32:22,1
+2027-03-25,IST,FRA,business,,,2026-12-25T11:32:22,1
