@@ -1,12 +1,4 @@
 day,orig,dest,cabin,price,source,fetched,nonstop
-2027-01-02,ATH,FRA,business,,probe,2026-12-30T11:51:34,1
-2027-01-02,ATH,FRA,economy,340.0,calendar,2026-12-30T11:51:34,1
-2027-01-02,ATH,ZRH,business,,probe,2026-12-30T11:51:34,1
-2027-01-02,ATH,ZRH,economy,444.0,calendar,2026-12-30T11:51:34,1
-2027-01-02,FRA,ATH,business,,,2026-12-30T11:51:34,1
-2027-01-02,FRA,ATH,economy,,probe,2026-12-30T11:51:34,1
-2027-01-02,ZRH,ATH,business,,,2026-12-30T11:51:34,1
-2027-01-02,ZRH,ATH,economy,,probe,2026-12-30T11:51:34,1
 2027-01-03,ATH,FRA,business,,probe,2026-12-30T11:51:34,1
 2027-01-03,ATH,FRA,economy,482.0,calendar,2026-12-30T11:51:34,1
 2027-01-03,ATH,ZRH,business,,probe,2026-12-30T11:51:34,1
